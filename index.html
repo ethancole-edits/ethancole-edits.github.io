@@ -371,8 +371,24 @@
     .work-summary {
       font-size: 0.86rem;
       color: var(--ink-muted);
-      margin: 0;
+      margin: 0 0 12px;
       line-height: 1.5;
+    }
+    .work-breakdown {
+      margin-top: auto;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      line-height: 1.45;
+    }
+    .work-breakdown strong {
+      color: var(--brass);
+      font-weight: 500;
     }
 
     /* Pricing Grid */
@@ -590,17 +606,17 @@
         <div>
           <div class="status-pill">
             <span class="status-dot"></span>
-            Available for Q1 Episodes &amp; Data-Viz Packs
+            Available for Agency Overflow, Q1 Episodes &amp; Data-Viz Packs
           </div>
-          <h1>Documentary editing &amp; code-driven motion graphics for business, finance, and SaaS.</h1>
+          <h1>Documentary editing &amp; Parametric Editorial Data-Viz Engine for business, finance, and SaaS.</h1>
           <p class="hero-sub">
-            I help YouTube channels, research studios, and B2B software teams turn dense scripts and financial filings into crisp 24fps stories—engineered programmatically for fast numeric revisions and delivered 100% asynchronously.
+            I partner with YouTube agencies, documentary studios, and B2B software teams to deliver 24fps edits and deterministic code-driven charts—zero AI hallucination, zero brand drift, and zero AE plugin friction.
           </p>
           <div class="spec-strip">
             <span class="spec-tag">DaVinci Resolve · 24fps Rec.709</span>
-            <span class="spec-tag">Code-Driven Data Viz</span>
-            <span class="spec-tag">-14 LUFS Broadcast Mix</span>
-            <span class="spec-tag">100% Async · No Calls Needed</span>
+            <span class="spec-tag">4K ProRes 4444 (RGB+Alpha)</span>
+            <span class="spec-tag">Zero Brand Drift · Code Data-Viz</span>
+            <span class="spec-tag">100% Async · 12h Data Hotfix SLA</span>
           </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#work">Browse 9 Samples</a>
@@ -653,15 +669,15 @@
 
         <div class="pricing-grid">
           <div class="tier-card">
-            <div class="tier-label">TIER 1 · FAST ADD-ON</div>
-            <h3 class="tier-name">Custom Data-Viz Pack</h3>
-            <p class="tier-price">$250 – $450</p>
-            <p class="tier-turnaround">Turnaround: 24 – 48 hours</p>
+            <div class="tier-label">TIER 1 · AGENCY &amp; CHANNEL ADD-ON</div>
+            <h3 class="tier-name">Parametric Data-Viz Pack</h3>
+            <p class="tier-price">$300 – $800</p>
+            <p class="tier-turnaround">Turnaround: 24 – 48 hours (60–90s total modules)</p>
             <ul class="tier-list">
-              <li>5–8 bespoke animated charts, 10-K callouts, or timelines</li>
-              <li>Delivered in 1080p/2K 24fps matching your channel palette</li>
-              <li>Programmatic build for rapid figure &amp; label edits</li>
-              <li>2 consolidated revision rounds included</li>
+              <li>5–8 deterministic charts, 10-K callouts, or timelines from JSON/CSV</li>
+              <li>Segmented 5–20s 4K ProRes 4444 (RGB+Alpha) — zero AE plugins</li>
+              <li>Drops straight onto Premiere, DaVinci, or FCPX V2 track</li>
+              <li>Same-Day / 12h async data hotfix SLA + 2 revision rounds</li>
             </ul>
           </div>
 
@@ -716,13 +732,13 @@
           </div>
           <div class="step-card">
             <div class="step-num">03 / REVIEW</div>
-            <h3>Timecoded Preview Cut</h3>
-            <p>You receive a 720p timecoded preview cut to leave frame-accurate notes. Two consolidated revision rounds are included.</p>
+            <h3>Streaming Review Cut</h3>
+            <p>Review via instant streaming links (no giant downloads) with frame-accurate timecodes. Includes 2 revision rounds + 12h async data hotfixes.</p>
           </div>
           <div class="step-card">
             <div class="step-num">04 / MASTER</div>
-            <h3>Final Broadcast Handoff</h3>
-            <p>Upon final approval and balance release, you receive the clean unwatermarked 1080p/2K Rec.709 master mixed to -14 LUFS.</p>
+            <h3>Zero-Friction Handoff</h3>
+            <p>Upon final approval, receive clean unwatermarked 2K Rec.709 (-14 LUFS) masters or segmented 5–20s 4K ProRes 4444 Alpha overlays.</p>
           </div>
         </div>
       </div>
@@ -781,6 +797,8 @@
         duration: "0:33",
         spec: "2K · 24fps · -14 LUFS",
         summary: "Dark editorial business & finance showreel highlighting code-driven SEC 10-K callouts, margin charts, and retention pacing.",
+        role: "100% Solo: Edit, Code Data-Viz, Color & -14 LUFS Mix",
+        timestamps: "00:00–00:33 Curated dark-editorial highlights",
         localVideo: "../02_成品输出/01_Main_Showreel_33s.mp4",
         poster: "./thumbs/01_thumb.jpg",
         youtubeId: "tlsgnqKghYE",
@@ -794,6 +812,8 @@
         duration: "2:54",
         spec: "1080p · 24fps · -14 LUFS",
         summary: "Full bright paper-and-ink mini-documentary blending archival & daylight B-roll with 6 bespoke motion modules (cost slider, SVG map, 90% dot-swarm, timeline).",
+        role: "100% Solo: DaVinci Edit, 6 Code Modules, Grade & Audio",
+        timestamps: "00:20 Title · 01:02 -97.3% Slider · 01:16 ISO Map · 01:52 Dot-Swarm · 02:10 Timeline",
         localVideo: "../02_成品输出/07_Vox_Editorial_Hybrid_Documentary_2m54s.mp4",
         poster: "./thumbs/07_thumb.jpg",
         youtubeId: "yu3oajmrreE",
@@ -807,6 +827,8 @@
         duration: "0:22",
         spec: "1080p · 30fps · -14 LUFS",
         summary: "Razor-tight unified-dark 2.5D FinTech launch film featuring fractured ledger tiles, Bezier pipelines, scanline reconciliation audit, live rescaling $4.80M curve, and 3D ROI flip cards.",
+        role: "100% Solo: Parametric Motion Design & UI Sound Mix",
+        timestamps: "00:05 Bezier Merge · 00:08 Scanline Audit · 00:11 $4.80M Curve · 00:14 3D ROI Flip",
         localVideo: "../02_成品输出/08_FinTech_SaaS_Launch_Vellum_22s.mp4",
         poster: "./thumbs/08_thumb.jpg",
         youtubeId: "BTopeqx9Qg4",
@@ -820,6 +842,8 @@
         duration: "0:30",
         spec: "1080p · 30fps · -14 LUFS",
         summary: "Unofficial spec concept study (not commissioned by Attio) showcasing pure-porcelain UI choreography, spatial dictation, live ICP table filtering, Smartflow agentic DAGs, and desktop UI foley.",
+        role: "100% Solo: UI Choreography, Code Motion & Foley",
+        timestamps: "00:06 ICP Filter · 00:11 Smartflow DAG · 00:17 Cursor Flyover · 00:23 Word Relay",
         localVideo: "../02_成品输出/09_SaaS_UI_Launch_Spec_Concept_30s.mp4",
         poster: "./thumbs/09_thumb.jpg",
         youtubeId: "Kf2Ms7TtenU",
@@ -833,6 +857,8 @@
         duration: "0:32",
         spec: "1080p · 30fps",
         summary: "Warm editorial light-mode breakdown of $100 SaaS ARR allocation: Sankey P&L flows, gross margin donut, CAC payback, and 118% Net Revenue Retention.",
+        role: "100% Solo: Parametric Charts & UI SFX",
+        timestamps: "00:04 Sankey P&L · 00:09 Margin Donut · 00:13 CAC Funnel · 00:24 118% NRR Bar",
         localVideo: "../02_成品输出/04_SaaS_Economics_Editorial_32s.mp4",
         poster: "./thumbs/04_thumb.jpg",
         youtubeId: "9UYW4Yq-p98",
@@ -846,6 +872,8 @@
         duration: "0:36",
         spec: "1080p · 30fps",
         summary: "Swiss-editorial tech data motion package visualizing multi-series inference price curves, latency callouts, cost waterfalls, and telemetry dashboards.",
+        role: "100% Solo: Deterministic Data Viz & Audio Mix",
+        timestamps: "00:04 Price Curve · 00:08 API Telemetry · 00:17 Cost Compare · 00:24 Versus Split",
         localVideo: "../02_成品输出/05_Tech_Data_Motion_AI_Economics_36s.mp4",
         poster: "./thumbs/05_thumb.jpg",
         youtubeId: "NKU8YDZkP-4",
@@ -859,6 +887,8 @@
         duration: "0:45",
         spec: "2K · 24fps · -14 LUFS",
         summary: "Retention-engineered first 45 seconds demonstrating tight narrative hook pacing, layered sound design, and integrated financial overlays.",
+        role: "100% Solo: Pacing, Financial Overlays & Sound Design",
+        timestamps: "00:00–00:45 Continuous Cold Open sequence",
         localVideo: "../02_成品输出/03_Cold_Open_SVB_Collapse_45s.mp4",
         poster: "./thumbs/03_thumb.jpg",
         youtubeId: "fOiklTdEP7Q",
@@ -872,6 +902,8 @@
         duration: "0:30",
         spec: "2K · 24fps",
         summary: "Standalone dark-editorial data-visualization showcase: animated SEC filings, corporate monopoly diagrams, and margin comparisons.",
+        role: "100% Solo: Code-Driven Financial Motion Pack",
+        timestamps: "00:00–00:30 Standalone SEC 10-K & chart overlays",
         localVideo: "../02_成品输出/02_Data_Viz_Showcase_30s.mp4",
         poster: "./thumbs/02_thumb.jpg",
         youtubeId: "x3bCMTdThHU",
@@ -885,6 +917,8 @@
         duration: "0:45",
         spec: "2K · 24fps · Rec.709",
         summary: "Historical documentary excerpt featuring 2.5D archival photo camera movement, atmospheric color grading, and cinematic sound design.",
+        role: "100% Solo: Archival 2.5D Motion, Grade & SFX",
+        timestamps: "00:00–00:45 Archival documentary sequence",
         localVideo: "../02_成品输出/06_Archival_Storytelling_JPMorgan_45s.mp4",
         poster: "./thumbs/06_thumb.jpg",
         youtubeId: "vNcr7AWCkPs",
@@ -947,6 +981,10 @@
             </div>
             <h3 class="work-title">${item.title}</h3>
             <p class="work-summary">${item.summary}</p>
+            <div class="work-breakdown">
+              <span><strong>Role:</strong> ${item.role}</span>
+              <span><strong>Motion:</strong> ${item.timestamps}</span>
+            </div>
           </div>
         </article>
       `).join("");
@@ -984,7 +1022,7 @@
       const ytLink = item.youtubeId && item.youtubeId.trim() !== ""
         ? ` <a href="https://youtu.be/${encodeURIComponent(item.youtubeId.trim())}" target="_blank" rel="noopener" style="color:var(--brass);text-decoration:underline;margin-left:8px;white-space:nowrap;">Watch on YouTube &#8599;</a>`
         : "";
-      modalDesc.innerHTML = `${item.summary}${ytLink}`;
+      modalDesc.innerHTML = `${item.summary}${ytLink}<div style="margin-top:8px;font-family:var(--font-mono);font-size:0.78rem;color:var(--ink-muted);"><strong style="color:var(--brass);">Role:</strong> ${item.role} &nbsp;&middot;&nbsp; <strong style="color:var(--brass);">Motion:</strong> ${item.timestamps}</div>`;
       modal.classList.add("open");
     }
 
